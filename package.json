@@ -1,0 +1,16 @@
+{
+  "name": "collaborative-crdt-kanban-board",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @crdt-kanban/web",
+    "dev:sync-server": "npm run dev --workspace @crdt-kanban/sync-server",
+    "build:web": "npm run build --workspace @crdt-kanban/web"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.4"
+  }
+}
